@@ -1,6 +1,6 @@
 cask "mimamori" do
-  version "1.6.0"
-  sha256 "8fe7e6a1008664bab3992f6fe0059d8031d439eb4e21dd76d107dc9d53ec0921"
+  version "1.6.1"
+  sha256 "a14a575fff24d15aaddfc7463ca4067a4abdf255d6dbbe3eff35036510a7515e"
 
   url "https://github.com/CocoaBeans/mimamori/releases/download/v#{version}/Mimamori-#{version}.dmg"
   name "Mimamori"
